@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>MT5 CopyTrade Dashboard</title>
+<link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="topbar">
+    <h1>MT5 CopyTrade Dashboard</h1>
+    <div class="topbar-status">
+      <span id="connStatus" class="badge badge-unknown">Đang kết nối...</span>
+      <span id="clock" class="clock"></span>
+    </div>
+  </header>
+
+  <main id="app">
+    <section>
+      <h2>Master</h2>
+      <div id="masters" class="card-grid"></div>
+    </section>
+
+    <section>
+      <h2>Slave</h2>
+      <div id="slaves" class="card-grid"></div>
+    </section>
+  </main>
+
+  <div id="toast" class="toast"></div>
+
+  <script src="app.js"></script>
+</body>
+</html>
